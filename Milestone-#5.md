@@ -16,6 +16,12 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 **Product Backlog esteso con story points e how to demo**: [https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
 **Definizione di "Done"**:
 # Sezione Sprint #1
+**Goal**: <br>
+**Sprint planning**: <br>
+**Test cases**: <br>
+**Sprint review**: <br>
+**Product backlog refinement**: <br>
+**Sprint Retrospective**: <br>
 
 
 
