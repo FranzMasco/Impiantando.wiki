@@ -24,6 +24,7 @@ Una user story può essere considerata "done" quando vengono rispettate le segue
 - Il codice è stato testato da almeno 2 membri del team
 - Sono stati discussi e risolti eventuali errori trovati durante il testing
 - La documentazione è stata letta e revisionata da almeno 2 membri del team
+- La documentazione aggiornata è stata pubblicata
 
 # Sezione Sprint #1
 **Goal**: <br>
