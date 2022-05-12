@@ -4,8 +4,8 @@ Pietro Fronza pietro.fronza@studenti.unitn.it @PietroFronzaUnitTn <br>
 Stefano Genetti stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN <br>
 Francesco Mascotti francesco.mascotti@studenti.unitn.it @FranzMasco
 ### Project idea
-Il progetto "Impiantando" consiste in un gestionale per centri sportivi.<br>
-La Web Application permetterà di iscriversi a svariati corsi tenuti in questi centri sportivi.<br>
+L'obiettivo del progetto è la realizzazione di una web application per la gestione di centri sportivi.<br>
+La soluzione software intende offrire un servizio all’amministratore di un centro sportivo, ai responsabili dei corsi che vengono tenuti nelle strutture, alle persone che frequentano gli impianti.<br>
 ### Links
 Github: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMasco/Impiantando/)
 <br>
