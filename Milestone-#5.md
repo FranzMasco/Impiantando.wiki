@@ -10,7 +10,7 @@ La Web Application permetterà di iscriversi a svariati corsi tenuti in questi c
 Github: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMasco/Impiantando/)
 <br>
 # Sezione generale
-
+Inserire testo qui
 
 <br>
 # Sezione Sprint #1
