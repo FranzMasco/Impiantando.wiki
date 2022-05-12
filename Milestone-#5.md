@@ -10,8 +10,8 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 Github: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMasco/Impiantando/)
 <br>
 # Sezione generale
-Inserire testo qui
-
+Product Backlog (Milestone #4): [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
+Product Backlog esteso con story points e how to demo: [https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing)
 # Sezione Sprint #1
 
 
