@@ -1,6 +1,6 @@
 # Progetto Ingegneria del Software 2 Anno Accademico 2021/2022
 ## Progetto "Impiantando"
-### Pietro Fronza - Stefano Genetti - Francesco Mascotti
-Pietro Fronza @PietroFronzaUnitTn
-Stefano Genetti @StefanoGenettiUniTN
-Francesco Mascotti @FranzMasco
+### Team members
+Pietro Fronza pietro.fronza@studenit.unitn.it @PietroFronzaUnitTn <br>
+Stefano Genetti stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN <br>
+Francesco Mascotti francesco.mascotti@studenti.unitn.it @FranzMasco
