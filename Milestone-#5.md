@@ -12,5 +12,8 @@ Github: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMas
 # Sezione generale
 Inserire testo qui
 
-<br>
 # Sezione Sprint #1
+
+
+
+
