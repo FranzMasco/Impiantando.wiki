@@ -16,7 +16,15 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 **Product Backlog (Milestone #4)**: [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
 **Product Backlog esteso con story points e how to demo**:[https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
 **Sprint Backlog**:[https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
-**Definizione di "Done"**:
+**Definizione di "Done"**:<br>
+Una user story può essere considerata "done" quando vengono rispettate le seguenti condizioni:
+- Ogni task della user story è stata implementata
+- Il codice è adeguatamente commentato
+- Sono stati eseguiti il commit e il merge del codice nel branch di sviluppo in modo da rendere disponibile il codice agli altri membri del team
+- Il codice è stato testato da almeno 2 membri del team
+- Sono stati discussi e risolti eventuali errori trovati durante il testing
+- La documentazione è stata letta e revisionata da almeno 2 membri del team
+
 # Sezione Sprint #1
 **Goal**: <br>
 **Sprint planning**: <br>
