@@ -9,7 +9,7 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 ### Links
 **Github**: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMasco/Impiantando/) <br>
 **Slack**: [https://join.slack.com/t/impiantando/shared_invite/zt-196dg99g0-UZTG5SYPPK8BjyLyjDNirg](https://join.slack.com/t/impiantando/shared_invite/zt-196dg99g0-UZTG5SYPPK8BjyLyjDNirg)
-**Apiary**:[https://app.apiary.io/impiantando1/editor](https://app.apiary.io/impiantando1/editor)
+**Apiary**: [https://app.apiary.io/impiantando1/editor](https://app.apiary.io/impiantando1/editor)
 <br>
 # Sezione generale
 **Organizzazione repository**: <br>
@@ -30,7 +30,7 @@ Una user story può essere considerata "done" quando vengono rispettate le segue
 # Sezione Sprint #1
 **Goal**: <br>
 **Sprint planning**: <br>
-**Test cases**: <br>
+**Test cases**: [https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
 **Sprint review**: <br>
 **Product backlog refinement**: <br>
 **Sprint Retrospective**: <br>
