@@ -21,7 +21,7 @@ L'implementazione della applicazione web è contenuto nella cartella **WebApplic
 - `public` : cartella contenente i file utilizzati dal browser dell'utente che usufruisce del servizio esposto dalle API di Impiantando
 - `routes` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application<br>
 
-**Strategia di branching**: Gitflow Workflow<br>
+**Strategia di branching**: `Gitflow Workflow`<br>
 Per agevolare la collaborazione nello sviluppo del prodotto software è stata adottata la strategia di branching _Gitflow Workflow_. Il workflow utilizza due branch principali: **main** (corrispondente a _Master_ in figura) e **develop**. Il branch master ospita la storia delle release ufficiali del prodotto software. Il branch develop invece è quello che si percorre nel corso del processo implementativo e dal quale si diramano i branch corrispondenti alle diverse funzionalità. I commit sul branch main sono stati etichettati con dei tag per tenere traccia della versione del software pubblicato.<br>
 ![image](https://user-images.githubusercontent.com/57845191/169705872-d64585de-c826-4909-9564-a0521087e725.png)
 <br>
