@@ -1,6 +1,6 @@
 # Sezione introduttiva
 ### Team members
-Pietro Fronza MATRICOLA: 209251 pietro.fronza@studenti.unitn.it @PietroFronzaUnitTn<br>
+Pietro Fronza MATRICOLA: 209251 pietro.fronza@studenti.unitn.it @PietroFronzaUniTn<br>
 Stefano Genetti MATRICOLA: 209469 stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN<br>
 Francesco Mascotti MATRICOLA: 209408 francesco.mascotti@studenti.unitn.it @FranzMasco
 ### Project idea
