@@ -17,7 +17,7 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 - `.env.example` : L'applicazione utilizza delle variabili d'ambiente specificate all'interno di un file `.env`. In `.env.example` viene esemplificata la struttura del file `.env`. Per eseguire l'applicazione in locale è necessario creare il file `.env` e compilarlo come spiegato in `.env.example`
 - `models` : cartella contenente i modelli che sono stati mappati all'interno della base di dati
 - `public` : cartella contenente i file utilizzati dal browser dell'utente che usufruisce del servizio esposto dalle API di Impiantando
-- `routes` : cartella contenente un file specifico per raggruppare le routes e i middlewares appartenenti a uno stesso aspetto della web application<br>
+- `routes` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application<br>
 
 **Strategia di branching**: <br>
 **Product Backlog (Milestone #4)**: [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
