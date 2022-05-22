@@ -1,8 +1,8 @@
 # Sezione introduttiva
 ### Team members
-Pietro Fronza pietro.fronza@studenti.unitn.it @PietroFronzaUnitTn<br>
-Stefano Genetti stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN<br>
-Francesco Mascotti francesco.mascotti@studenti.unitn.it @FranzMasco
+Pietro Fronza MATRICOLA: 209251 pietro.fronza@studenti.unitn.it @PietroFronzaUnitTn<br>
+Stefano Genetti MATRICOLA: 209469 stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN<br>
+Francesco Mascotti MATRICOLA: 209408 francesco.mascotti@studenti.unitn.it @FranzMasco
 ### Project idea
 L'obiettivo del progetto è la realizzazione di una web application per la gestione di centri sportivi.<br>
 La soluzione software intende offrire un servizio all’amministratore di un centro sportivo, ai responsabili dei corsi che vengono tenuti nelle strutture, alle persone che frequentano gli impianti.<br>
