@@ -16,7 +16,6 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 **Strategia di branching**: <br>
 **Product Backlog (Milestone #4)**: [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
 **Product Backlog esteso con story points e how to demo**:[https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
-**Sprint Backlog**:[https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
 **Definizione di "Done"**:<br>
 Una user story può essere considerata "done" quando vengono rispettate le seguenti condizioni:
 - Ogni task della user story è stata implementata
@@ -29,7 +28,7 @@ Una user story può essere considerata "done" quando vengono rispettate le segue
 
 # Sezione Sprint #1
 **Goal**: <br>
-**Sprint planning**: <br>
+**Sprint planning**: [https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
 **Test cases**: [https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
 **Sprint review**: <br>
 **Product backlog refinement**: <br>
