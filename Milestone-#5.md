@@ -19,6 +19,7 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 - `models` : cartella contenente i modelli che sono stati mappati all'interno della base di dati
 - `public` : cartella contenente i file utilizzati dal browser dell'utente che usufruisce del servizio esposto dalle API di Impiantando
 - `routes` : cartella contenente un file specifico per raggruppare le routes appartenenti a uno stesso aspetto della web application
+<br>
 **Strategia di branching**: <br>
 **Product Backlog (Milestone #4)**: [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
 **Product Backlog esteso con story points e how to demo**:[https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
