@@ -12,14 +12,13 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 <br>
 # Sezione generale
 **Organizzazione repository**: <br>
-
 - `index.js` : Punto di inizio dell'esecuzione dell'applicazione Express. Il file è contenuto nella root directory e può essere eseguito in locale con il comando `node -r dotenv/config index.js` o con il comando `start_local`. Prima di lanciare l'esecuzione è opportuno installare tutte le dipendenze necessarie con il comando `npm install`
 - `app.js` : Contiente la business logic della web application. Il codice espone le API includendo i riferimenti alle routes implementate
 - `.env.example` : L'applicazione utilizza delle variabili d'ambiente specificate all'interno di un file `.env`. In `.env.example` viene esemplificata la struttura del file `.env`. Per eseguire l'applicazione in locale è necessario creare il file `.env` e compilarlo come spiegato in `.env.example`
 - `models` : cartella contenente i modelli che sono stati mappati all'interno della base di dati
 - `public` : cartella contenente i file utilizzati dal browser dell'utente che usufruisce del servizio esposto dalle API di Impiantando
-- `routes` : cartella contenente un file specifico per raggruppare le routes appartenenti a uno stesso aspetto della web application
-<br>
+- `routes` : cartella contenente un file specifico per raggruppare le routes appartenenti a uno stesso aspetto della web application<br>
+
 **Strategia di branching**: <br>
 **Product Backlog (Milestone #4)**: [https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing](https://docs.google.com/document/d/14zkRvLL3frsEESJUXi0N1T1DnUkv15t4909_L43ZJxE/edit?usp=sharing) <br>
 **Product Backlog esteso con story points e how to demo**:[https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
