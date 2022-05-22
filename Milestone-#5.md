@@ -12,6 +12,8 @@ La soluzione software intende offrire un servizio all’amministratore di un cen
 <br>
 # Sezione generale
 **Organizzazione repository**: <br>
+All'interno della cartella **documentazioneUtile** vengono inseriti alcuni artefatti a supporto del processo implementativo e utili al fine di produrre una documentazione essenziale per migliorare la qualità e mantenibilità del progetto software.
+L'implementazione della applicazione web è contenuto nella cartella **WebApplication** così organizzata:
 - `index.js` : Punto di inizio dell'esecuzione dell'applicazione Express. Il file è contenuto nella root directory e può essere eseguito in locale con il comando `node -r dotenv/config index.js` o con il comando `start_local`. Prima di lanciare l'esecuzione è opportuno installare tutte le dipendenze necessarie con il comando `npm install`
 - `app.js` : Contiente la business logic della web application. Il codice espone le API includendo i riferimenti alle routes implementate
 - `.env.example` : L'applicazione utilizza delle variabili d'ambiente specificate all'interno di un file `.env`. In `.env.example` viene esemplificata la struttura del file `.env`. Per eseguire l'applicazione in locale è necessario creare il file `.env` e compilarlo come spiegato in `.env.example`
