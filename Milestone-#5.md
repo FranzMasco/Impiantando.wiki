@@ -7,7 +7,6 @@ Francesco Mascotti MATRICOLA: 209408 francesco.mascotti@studenti.unitn.it @Franz
 L'obiettivo del progetto è la realizzazione di una web application per la gestione di centri sportivi.<br>
 La soluzione software intende offrire un servizio all’amministratore di un centro sportivo, ai responsabili dei corsi che vengono tenuti nelle strutture, alle persone che frequentano gli impianti.<br>
 ### Links
-**Github**: [https://github.com/FranzMasco/Impiantando/](https://github.com/FranzMasco/Impiantando/) <br>
 **Slack**: [https://join.slack.com/t/impiantando/shared_invite/zt-196dg99g0-UZTG5SYPPK8BjyLyjDNirg](https://join.slack.com/t/impiantando/shared_invite/zt-196dg99g0-UZTG5SYPPK8BjyLyjDNirg) <br>
 **Apiary**: [https://app.apiary.io/impiantando1/editor](https://app.apiary.io/impiantando1/editor)
 <br>
