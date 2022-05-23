@@ -93,16 +93,16 @@ La user story _Modifica corso_ non è stata completata. L'importanza della possi
    vi. L'utilizzo della piattaforma Discord ha permesso al team di collaborare e rimanere in contatto efficacemente anche quando non è stato possibile incontrarsi di persona<br>
   vii. Tenere traccia su Slack dei punti di discussione emersi nel corso dei meeting ha agevolato e migliorato la produzione del presente documento<br>
 
-- Cosa non è andato bene
-    i. Nel corso dello sprint il team si è reso conto di non aver quantificato opportunamente l'effort di alcuni task. Talvolta le stime non hanno tenuto bene in considerazione il tempo necessario per approfondire alcuni aspetti essenziali e la laboriosità dell'implementazione di certi elementi, a prima vista di più rapida realizzazione<br>
-   ii. Si è osservato che tendenzialmente i meeting svolti in remoto non hanno saputo avere la stessa qualità di quelli che si sono tenuti di persona. Molto spesso i tempi di svolgimento del meeting in remoto sono stati caraterizzati da una durata eccessiva rispetto a quella consigliata dalla metodologia agile di Scrum<br>
-  iii. Talvolta è capitato di dimenticarsi di aggiornare lo sprint backlog dopo aver svolto alcune funzionalità<br>
+- Cosa non è andato bene<br><br>
+    i. Nel corso dello sprint il team si è reso conto di non aver quantificato opportunamente l'effort di alcuni task. Talvolta le stime non hanno tenuto bene in considerazione il tempo necessario per approfondire alcuni aspetti essenziali e la laboriosità dell'implementazione di certi elementi, a prima vista di più rapida realizzazione<br><br>
+   ii. Si è osservato che tendenzialmente i meeting svolti in remoto non hanno saputo avere la stessa qualità di quelli che si sono tenuti di persona. Molto spesso i tempi di svolgimento del meeting in remoto sono stati caraterizzati da una durata eccessiva rispetto a quella consigliata dalla metodologia agile di Scrum<br><br>
+  iii. Talvolta è capitato di dimenticarsi di aggiornare lo sprint backlog dopo aver svolto alcune funzionalità<br><br>
 
-- Cosa possiamo fare per migliorare
-   i. Per quanto possibile si cercherà di avere a disposizione più momenti per collaborare di persona allo svolgimento del progetto. Si è osservato infatti che una frequente comunicazione tra i membri del gruppo di lavoro garantisce riultati migliori<br>
-  ii. E' importante che ogni membro del gruppo automatizzi l'abitudine di indicare il proprio nome all'interno dello sprint backlog prima dell'inizio dello sviluppo di una feature e, nel corso dell'implementazione mantenere aggiornato l'effort residuo<br>
- iii. Prendere spunto dall'esperienza vissuta per migliorare l'identificazione dei task negli sprint successivi<br>
-  iv. Prendere spunto dall'esperienza vissuta per proporre stime dell'effort migliori che tengano conto del tempo necessario per consultare materiale di approfondimento essenziale e del tempo richiesto per costruire le interfacce grafiche<br>  
+- Cosa possiamo fare per migliorare<br><br>
+   i. Per quanto possibile si cercherà di avere a disposizione più momenti per collaborare di persona allo svolgimento del progetto. Si è osservato infatti che una frequente comunicazione tra i membri del gruppo di lavoro garantisce riultati migliori<br><br>
+  ii. E' importante che ogni membro del gruppo automatizzi l'abitudine di indicare il proprio nome all'interno dello sprint backlog prima dell'inizio dello sviluppo di una feature e, nel corso dell'implementazione mantenere aggiornato l'effort residuo<br><br>
+ iii. Prendere spunto dall'esperienza vissuta per migliorare l'identificazione dei task negli sprint successivi<br><br>
+  iv. Prendere spunto dall'esperienza vissuta per proporre stime dell'effort migliori che tengano conto del tempo necessario per consultare materiale di approfondimento essenziale e del tempo richiesto per costruire le interfacce grafiche<br><br>  
 
 
 
