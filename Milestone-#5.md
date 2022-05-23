@@ -25,7 +25,7 @@ L'implementazione della applicazione web è contenuto nella cartella **WebApplic
 Per agevolare la collaborazione nello sviluppo del prodotto software è stata adottata la strategia di branching _Gitflow Workflow_. Il workflow utilizza due branch principali: **main** (corrispondente a _Master_ in figura) e **develop**. Il branch master ospita la storia delle release ufficiali del prodotto software. Il branch develop invece è quello che si percorre nel corso del processo implementativo e dal quale si diramano i branch corrispondenti alle diverse funzionalità. I commit sul branch main sono stati etichettati con dei tag per tenere traccia della versione del software pubblicato.<br>
 ![image](https://user-images.githubusercontent.com/57845191/169705872-d64585de-c826-4909-9564-a0521087e725.png)
 <br>
-**Product Backlog**:[https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
+**Product Backlog**:[link](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
 **Definizione di "Done"**:<br>
 Una user story può essere considerata "done" quando vengono rispettate le seguenti condizioni:
 - Ogni task della user story è stata implementata
