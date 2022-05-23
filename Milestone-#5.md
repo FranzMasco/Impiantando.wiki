@@ -45,7 +45,7 @@ _Metafora dell'automobile proposta da Henrik Kniberg [Making sense of MVP (Minim
 **Sprint planning**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing)<br>
 - All'inizio dell'incontro è stato discusso il product backlog costruito per la Milestone numero quattro
 
-- Utilizzando la metodologia _Planning Poker_ il team ha votato cercando di convergere sulla stima degli effort previsti per la realizzazione delle singole user story
+- Utilizzando la metodologia _Planning Poker_ il team ha votato cercando di convergere sulla stima degli effort previsti per la realizzazione delle singole user story. La stima risultante per ogni user story è funzione del suo volume, del rischio ad essa associato, del livello di incertezza che la caratterizza e della sua complessità
 
 - Nel campo _How to demo_ è stata riportata una descrizione ad alto livello per capire _quando_ una specifica user story può essere considerata completata dal punto di vista dell'utilizzatore finale
 
