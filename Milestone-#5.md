@@ -63,6 +63,14 @@ _Metafora dell'automobile proposta da Henrik Kniberg [Making sense of MVP (Minim
 
 **Test cases**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
 **Sprint review**: <br>
+Al termine dell'iterazione è stata svolta una demo. Quest'ultima ha permesso di elaborare dei feedback e delle riflessioni nel corso del meeting. Di seguito si riassumono gli aspetti più importanti che sono emersi:
+- Sprint goal review: in consonanza con quanto espresso nella definizione dello _sprint goal_ sono state implementate tutte le funzionalità più importanti al fine di soddisfare le esigenze più essenziali delle varie categorie di utilizzatori finali. In sintesi:<br><br>
+    i. Ogni categoria di utente contemplata dal progetto software ha la possibilità di autenticarsi per accedere alla propria homepage<br><br>
+   ii. L'amministratore del centro sportivo può aggiungere, modificare, cancellare impianti sportivi e aggiungere, cancellare i corsi che si svolgono in questi ultimi<br><br>
+  iii. L'utente responsabile di un corso può visualizzare i corsi che gestisce e l'elenco degli iscritti<br><br>
+   iv. L'utente autenticato che si è iscritto a uno o più corsi può visualizzare sulla sua homepage l'elenco dei corsi ai quali si è iscritto<br><br>
+    v. La bacheca impiantando propone la lista dei centri sportivi registrati al servizio. Accedendo alle singole realtà è possibile consultare la lista delle strutture impiantistiche e dei corsi proposti<br><br>
+   vi. Una volta che si è completata la procedura di autenticazione l'utente può registrarsi a uno o più corsi<br><br>
 **Product backlog refinement**: <br>
 **Sprint Retrospective**: <br>
 
