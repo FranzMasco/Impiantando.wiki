@@ -71,7 +71,16 @@ Al termine dell'iterazione è stata svolta una demo. Quest'ultima ha permesso di
    iv. L'utente autenticato che si è iscritto a uno o più corsi può visualizzare sulla sua homepage l'elenco dei corsi ai quali si è iscritto<br><br>
     v. La bacheca impiantando propone la lista dei centri sportivi registrati al servizio. Accedendo alle singole realtà è possibile consultare la lista delle strutture impiantistiche e dei corsi proposti<br><br>
    vi. Una volta che si è completata la procedura di autenticazione l'utente può registrarsi a uno o più corsi<br><br>
-**Product backlog refinement**: <br>
+
+La user story _Modifica corso_ non è stata completata. L'importanza della possibilità di modificare un corso da parte di un utente amministratore è stata infatti rivalutata sulla base della seguente osservazione: per modificare un corso è possibile in modo abbastanza rapido cancellarlo per poi ricrearlo con le informazioni aggiornate. In questo senso si preferisce rimandare lo sviluppo dell'interfaccia utente per la modifica del corso al prossimo sprint.
+
+- Feedback: la demo ha dimostrato che tutte le funzionalità implementate funzionano correttamente e che soprattutto soddisfano i bisogni discussi nel corso della preparazione delle user story. Durante il meeting è emerso che l'interfaccia grafica molto minimale non invoglia l'utente a utilizzare il servizio e rende in alcuni punti poco intuitivo l'uso del software. Nel corso di questa prima iterazione il focus è stato quello di concentrarsi principalmente sulle funzionalità che il servizio intende offrire. Tuttavia nel corso della prossima iterazione è prevista l'implementazione di alcuni aspetti volti a migliorare l'usabilità del prodotto software: migliorare l'interfaccia utente, introdurre messaggi di errore e feedback per dare un riscontro visivo all'utente a seguito delle sue azioni.
+
+- Next steps: per ora l'applicativo software è esegubile solo in ambiente locale. Uno degli scopi del prossimo sprint è quello di trasferire il codice su un servizio di hoisting.
+
+**Product backlog refinement**: Le osservazioni emerse nel corso dello sprint review ci permettono di svolgere un _Product backlog refinement_<br>
+- Nel corso di questa prima iterazione sono stati elaborati dei test case solo dal punto di vista descrittivo, senza implementare codice di verifica automatizzata. Si sceglie di aggiungere al product backlog una user story "non funzionale" _Affidabilità_ nel contesto della quale l'utilizzatore della web application vuole essere sicuro che con elevata probabilità non troverà malfunzionamenti nell'utilizzo del prodotto software. Per soddisfare questo bisogno si elaborano specifici task per l'implementazione di testing automatizzato. A questo scopo sarà necessario modificare alcune delle funzioni Javascript già implementate per specificare dei valori di ritorno a seconda dell'esito di determinate operazioni.
+
 **Sprint Retrospective**: <br>
 
 
