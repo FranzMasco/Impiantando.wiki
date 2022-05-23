@@ -28,13 +28,13 @@ Per agevolare la collaborazione nello sviluppo del prodotto software è stata ad
 **Product Backlog**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/10pPHYbgxsILOv5u2Qvr6jNF7CWV3lmeddB5zcvcSL1Y/edit?usp=sharing) <br>
 **Definizione di "Done"**:<br>
 Una user story può essere considerata "done" quando vengono rispettate le seguenti condizioni:
-- Ogni task della user story è stata implementata
+- Ogni task della user story è stato implementato
 - Il codice è adeguatamente commentato
 - Sono stati eseguiti il commit e il merge del codice nel branch di sviluppo in modo da rendere disponibile il codice agli altri membri del team
 - Il codice è stato testato da almeno 2 membri del team
 - Sono stati discussi e risolti eventuali errori trovati durante il testing
-- La documentazione è stata letta e revisionata da almeno 2 membri del team
-- La documentazione aggiornata è stata pubblicata
+- L'eventuale documentazione prodotta è stata letta e revisionata da almeno 2 membri del team
+- La documentazione aggiornata con gli eventuali nuovi artefatti è stata pubblicata
 
 # Sezione Sprint #1
 **Goal**: <br>
