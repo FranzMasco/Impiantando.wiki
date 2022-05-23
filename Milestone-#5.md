@@ -81,6 +81,8 @@ La user story _Modifica corso_ non è stata completata. L'importanza della possi
 **Product backlog refinement**: Le osservazioni emerse nel corso dello sprint review ci permettono di svolgere un _Product backlog refinement_<br>
 - Nel corso di questa prima iterazione sono stati elaborati dei test case solo dal punto di vista descrittivo, senza implementare codice di verifica automatizzata. Si sceglie di aggiungere al product backlog una user story "non funzionale" _Affidabilità_ nel contesto della quale l'utilizzatore della web application vuole essere sicuro che con elevata probabilità non troverà malfunzionamenti nell'utilizzo del prodotto software. Per soddisfare questo bisogno si elaborano specifici task per l'implementazione di testing automatizzato. A questo scopo sarà necessario modificare alcune delle funzioni Javascript già implementate per specificare dei valori di ritorno a seconda dell'esito di determinate operazioni.
 
+Nel corso del meeting sono ermersi anche i seguenti aspetti. Quest'ultimi non causano direttamente una modifica del product backlog. Tuttavia questi aspetti saranno utili per migliorare la suddivisione in task delle user story che saranno prese in considerazione nel contesto del prossimo sprint backlog.
+
 - Come anticipato nel meeting precedente, la user story _Modifica corso_ non è stata del tutto completata. L'implementazione dell'interfaccia utente per la modifica di un corso viene per tanto rimandata a uno sprint successivo.
 
 - Nel corso del meeting il team riflette che è opportuno nei prossimi sprint aggiungere degli accorgimenti per migliorare la consistenza dei dati nel contesto di operazioni di modifica e cancellazione di documenti della base di dati.
