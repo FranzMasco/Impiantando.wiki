@@ -41,9 +41,9 @@ Una user story può essere considerata "done" quando vengono rispettate le segue
 ![immagine](https://user-images.githubusercontent.com/57845191/169769386-a7c16417-023e-4c1b-965f-df6a2dad8305.png)
 <br>
 _Metafora dell'automobile proposta da Henrik Kniberg [Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp)_
-<br>
-**Sprint planning**: [https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
-**Test cases**: [https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
+<br><br>
+**Sprint planning**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
+**Test cases**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
 **Sprint review**: <br>
 **Product backlog refinement**: <br>
 **Sprint Retrospective**: <br>
