@@ -43,6 +43,15 @@ Una user story può essere considerata "done" quando vengono rispettate le segue
 _Metafora dell'automobile proposta da Henrik Kniberg [Making sense of MVP (Minimum Viable Product) – and why I prefer Earliest Testable/Usable/Lovable](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp)_
 <br><br>
 **Sprint planning**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1U_yhMOT_ivMFQHCvw1fuGecUUNeNb-EC1kt0xPhhgvA/edit?usp=sharing) <br>
+    * All'inizio dell'incontro è stato discusso il product backlog costruito per la Milestone numero quattro
+    * Utilizzando la metodologia _Planning Poker_ il team ha votato cercando di convergere sulla stima degli effort previsti per la realizzazione delle singole user story
+    * Nel campo _How to demo_ è stata riportata una descrizione ad alto livello per capire _quando_ una specifica user story può essere considerata completata dal punto di vista dell'utilizzatore finale
+    * A questo punto il team ha riflettuto sulla propria capacity e, sulla base dell'importanza e dell'effort stimato, sono state selezionate le user story che compongono il primo sprint backlog. Nel corso del meeting è stata rivista l'importanza di alcune user story sulla base della seguente osservazione: la possibilità di preinserire dati, anche in modalità _hard coded_, ci permette di valorizzare maggiormente funzionalità di visualizzazione e utilizzo piuttosto che di inserimento dati. In questo senso è stata ad esempio data maggiore rilevanza alla possibilità dell'utente di autenticarsi piuttosto che di registrarsi.
+   * Le user story dello sprint backlog sono state divise in task
+   * Si sceglie di aggiungere per ogni user story un task _Eventuale produzione di documentazione utile_ dalla durata stimata di un'ora. Non per tutte le user story sarà necessario produrre documentazione. Tuttavia si ritiene opportuno che almeno un membro del team, per ogni user story, rifletta sull'eventualità di scrivere artefatti per migliorare la qualità e mantenibilità del progetto software
+   * Il team ha stimato la quantità di lavoro previsto in ore per lo svolgimento dei singoli task. In alcuni casi la stima tiene conto del tempo necessario per consultare materiali utili per capire come implementare determinati aspetti.
+   * E' stato inizializzato un ambiente _Slack_ per tenere traccia delle date e dei verbali riassuntivi dei daily scrum meeting che verranno svolti. Un membro del team è stato delegato al mantenimento dello spazio su Slack
+<br>
 **Test cases**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
 **Sprint review**: <br>
 **Product backlog refinement**: <br>
