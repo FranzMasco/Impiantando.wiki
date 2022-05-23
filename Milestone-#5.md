@@ -85,24 +85,24 @@ La user story _Modifica corso_ non è stata completata. L'importanza della possi
 
 **Sprint Retrospective**: Al termine dello sprint si è svolto un meeting per riflettere su _come_ è stata svolta l'iterazione al fine di identificare elementi utili per migliorare i prossimi sprint.<br>
 - Cosa è andato bene
-    i. L'abitudine di svolgere il _Daily scrum meeting_ si è rivelata essere molto utile. I brevi incontri hanno reso significativamente migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è rimasto aggiornato sullo svolgimento dei vari aspetti del progetto.
-   ii. L'utilizzo di un Google spreadsheet condiviso con l'elenco delle cose da fare ha agevolato la collaborazione e ha guidato il processo implementativo incentrandolo sul completamento degli aspetti più importanti 
-  iii. Il tool per la gestione della whiteboard su github si è rilevato efficace per avere un'idea dello stato di avanzamento del lavoro
-   iv. L'utilizzo della metodologia _Planning Poker_ è stato utile per migliorare il processo di velocity estimation
-    v. La strategia di branching adottata è stata messa in pratica correttamente
-   vi. L'utilizzo della piattaforma Discord ha permesso al team di collaborare e rimanere in contatto efficacemente anche quando non è stato possibile incontrarsi di persona
-  vii. Tenere traccia su Slack dei punti di discussione emersi nel corso dei meeting ha agevolato e migliorato la produzione del presente documento
+    i. L'abitudine di svolgere il _Daily scrum meeting_ si è rivelata essere molto utile. I brevi incontri hanno reso significativamente migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è rimasto aggiornato sullo svolgimento dei vari aspetti del progetto.<br>
+   ii. L'utilizzo di un Google spreadsheet condiviso con l'elenco delle cose da fare ha agevolato la collaborazione e ha guidato il processo implementativo incentrandolo sul completamento degli aspetti più importanti<br> 
+  iii. Il tool per la gestione della whiteboard su github si è rilevato efficace per avere un'idea dello stato di avanzamento del lavoro<br>
+   iv. L'utilizzo della metodologia _Planning Poker_ è stato utile per migliorare il processo di velocity estimation<br>
+    v. La strategia di branching adottata è stata messa in pratica correttamente<br>
+   vi. L'utilizzo della piattaforma Discord ha permesso al team di collaborare e rimanere in contatto efficacemente anche quando non è stato possibile incontrarsi di persona<br>
+  vii. Tenere traccia su Slack dei punti di discussione emersi nel corso dei meeting ha agevolato e migliorato la produzione del presente documento<br>
 
 - Cosa non è andato bene
-    i. Nel corso dello sprint il team si è reso conto di non aver quantificato opportunamente l'effort di alcuni task. Talvolta le stime non hanno tenuto bene in considerazione il tempo necessario per approfondire alcuni aspetti essenziali e la laboriosità dell'implementazione di certi elementi, a prima vista di più rapida realizzazione
-   ii. Si è osservato che tendenzialmente i meeting svolti in remoto non hanno saputo avere la stessa qualità di quelli che si sono tenuti di persona. Molto spesso i tempi di svolgimento del meeting in remoto sono stati caraterizzati da una durata eccessiva rispetto a quella consigliata dalla metodologia agile di Scrum
-  iii. Talvolta è capitato di dimenticarsi di aggiornare lo sprint backlog dopo aver svolto alcune funzionalità
+    i. Nel corso dello sprint il team si è reso conto di non aver quantificato opportunamente l'effort di alcuni task. Talvolta le stime non hanno tenuto bene in considerazione il tempo necessario per approfondire alcuni aspetti essenziali e la laboriosità dell'implementazione di certi elementi, a prima vista di più rapida realizzazione<br>
+   ii. Si è osservato che tendenzialmente i meeting svolti in remoto non hanno saputo avere la stessa qualità di quelli che si sono tenuti di persona. Molto spesso i tempi di svolgimento del meeting in remoto sono stati caraterizzati da una durata eccessiva rispetto a quella consigliata dalla metodologia agile di Scrum<br>
+  iii. Talvolta è capitato di dimenticarsi di aggiornare lo sprint backlog dopo aver svolto alcune funzionalità<br>
 
 - Cosa possiamo fare per migliorare
-   i. Per quanto possibile si cercherà di avere a disposizione più momenti per collaborare di persona allo svolgimento del progetto. Si è osservato infatti che una frequente comunicazione tra i membri del gruppo di lavoro garantisce riultati migliori
-  ii. E' importante che ogni membro del gruppo automatizzi l'abitudine di indicare il proprio nome all'interno dello sprint backlog prima dell'inizio dello sviluppo di una feature e, nel corso dell'implementazione mantenere aggiornato l'effort residuo
- iii. Prendere spunto dall'esperienza vissuta per migliorare l'identificazione dei task negli sprint successivi
-  iv. Prendere spunto dall'esperienza vissuta per proporre stime dell'effort migliori che tengano conto del tempo necessario per consultare materiale di approfondimento essenziale e del tempo richiesto per costruire le interfacce grafiche  
+   i. Per quanto possibile si cercherà di avere a disposizione più momenti per collaborare di persona allo svolgimento del progetto. Si è osservato infatti che una frequente comunicazione tra i membri del gruppo di lavoro garantisce riultati migliori<br>
+  ii. E' importante che ogni membro del gruppo automatizzi l'abitudine di indicare il proprio nome all'interno dello sprint backlog prima dell'inizio dello sviluppo di una feature e, nel corso dell'implementazione mantenere aggiornato l'effort residuo<br>
+ iii. Prendere spunto dall'esperienza vissuta per migliorare l'identificazione dei task negli sprint successivi<br>
+  iv. Prendere spunto dall'esperienza vissuta per proporre stime dell'effort migliori che tengano conto del tempo necessario per consultare materiale di approfondimento essenziale e del tempo richiesto per costruire le interfacce grafiche<br>  
 
 
 
