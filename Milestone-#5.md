@@ -81,17 +81,19 @@ La user story _Modifica corso_ non è stata completata. L'importanza della possi
 **Product backlog refinement**: Le osservazioni emerse nel corso dello sprint review ci permettono di svolgere un _Product backlog refinement_<br>
 - Nel corso di questa prima iterazione sono stati elaborati dei test case solo dal punto di vista descrittivo, senza implementare codice di verifica automatizzata. Si sceglie di aggiungere al product backlog una user story "non funzionale" _Affidabilità_ nel contesto della quale l'utilizzatore della web application vuole essere sicuro che con elevata probabilità non troverà malfunzionamenti nell'utilizzo del prodotto software. Per soddisfare questo bisogno si elaborano specifici task per l'implementazione di testing automatizzato. A questo scopo sarà necessario modificare alcune delle funzioni Javascript già implementate per specificare dei valori di ritorno a seconda dell'esito di determinate operazioni.
 
+- Come anticipato nel meeting precedente, la user story _Modifica corso_ non è stata del tutto completata. L'implementazione dell'interfaccia utente per la modifica di un corso viene per tanto rimandata a uno sprint successivo.
+
 - Nel corso del meeting il team riflette che è opportuno nei prossimi sprint aggiungere degli accorgimenti per migliorare la consistenza dei dati nel contesto di operazioni di modifica e cancellazione di documenti della base di dati.
 
 **Sprint Retrospective**: Al termine dello sprint si è svolto un meeting per riflettere su _come_ è stata svolta l'iterazione al fine di identificare elementi utili per migliorare i prossimi sprint.<br>
-- Cosa è andato bene
-    i. L'abitudine di svolgere il _Daily scrum meeting_ si è rivelata essere molto utile. I brevi incontri hanno reso significativamente migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è rimasto aggiornato sullo svolgimento dei vari aspetti del progetto.<br>
-   ii. L'utilizzo di un Google spreadsheet condiviso con l'elenco delle cose da fare ha agevolato la collaborazione e ha guidato il processo implementativo incentrandolo sul completamento degli aspetti più importanti<br> 
-  iii. Il tool per la gestione della whiteboard su github si è rilevato efficace per avere un'idea dello stato di avanzamento del lavoro<br>
-   iv. L'utilizzo della metodologia _Planning Poker_ è stato utile per migliorare il processo di velocity estimation<br>
-    v. La strategia di branching adottata è stata messa in pratica correttamente<br>
-   vi. L'utilizzo della piattaforma Discord ha permesso al team di collaborare e rimanere in contatto efficacemente anche quando non è stato possibile incontrarsi di persona<br>
-  vii. Tenere traccia su Slack dei punti di discussione emersi nel corso dei meeting ha agevolato e migliorato la produzione del presente documento<br>
+- Cosa è andato bene<br><br>
+    i. L'abitudine di svolgere il _Daily scrum meeting_ si è rivelata essere molto utile. I brevi incontri hanno reso significativamente migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è rimasto aggiornato sullo svolgimento dei vari aspetti del progetto.<br><br>
+   ii. L'utilizzo di un Google spreadsheet condiviso con l'elenco delle cose da fare ha agevolato la collaborazione e ha guidato il processo implementativo incentrandolo sul completamento degli aspetti più importanti<br><br>
+  iii. Il tool per la gestione della whiteboard su github si è rilevato efficace per avere un'idea dello stato di avanzamento del lavoro<br><br>
+   iv. L'utilizzo della metodologia _Planning Poker_ è stato utile per migliorare il processo di velocity estimation<br><br>
+    v. La strategia di branching adottata è stata messa in pratica correttamente<br><br>
+   vi. L'utilizzo della piattaforma Discord ha permesso al team di collaborare e rimanere in contatto efficacemente anche quando non è stato possibile incontrarsi di persona<br><br>
+  vii. Tenere traccia su Slack dei punti di discussione emersi nel corso dei meeting ha agevolato e migliorato la produzione del presente documento<br><br>
 
 - Cosa non è andato bene<br><br>
     i. Nel corso dello sprint il team si è reso conto di non aver quantificato opportunamente l'effort di alcuni task. Talvolta le stime non hanno tenuto bene in considerazione il tempo necessario per approfondire alcuni aspetti essenziali e la laboriosità dell'implementazione di certi elementi, a prima vista di più rapida realizzazione<br><br>
