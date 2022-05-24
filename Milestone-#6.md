@@ -6,7 +6,9 @@
 **Product backlog refinement**:<br>
 **Sprint Retrospective**:<br>
 
-# Sezione Sprint #2
+# Sezione finale
+**Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato**: <br>
+**Conclusioni finali**:<br>
 
 
 
