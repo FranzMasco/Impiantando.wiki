@@ -6,3 +6,4 @@ Stefano Genetti stefano.genetti@studenti.unitn.it @StefanoGenettiUniTN <br>
 Francesco Mascotti francesco.mascotti@studenti.unitn.it @FranzMasco
 
 ### [Milestone #5](https://github.com/FranzMasco/Impiantando/wiki/Milestone-%235)
+### [Milestone #6]
