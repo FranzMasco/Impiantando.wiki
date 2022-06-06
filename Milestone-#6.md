@@ -37,7 +37,27 @@ _[Figura 1.1]: Compatibilità Fetch_
 ![immagine](https://user-images.githubusercontent.com/57845191/172136873-76133412-7bcf-4609-b6af-306d1149c4e5.png)
 _[Figura 1.2]: Compatibilità framework Bootstrap_
 
-**Test cases**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0) <br>
+**Test cases**:<br>
+Uno degli obiettivi che caraterizza questo sprint è arricchire il valore del software prodotto raffinandolo attraverso un processo di testing approfondito. In generale il testing è stato diviso in due parti:
+
+* **Implementazione testing automatizzato** [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1o5KSUgb4XQADsny_TTYVsF7tXyLDAgBdW5bnFqeGu8M/edit#gid=0): al fine di testare le API esposte dal servizio REST sono state implementate delle suite di testing utilizzando il framework JavaScript Jest ed in particolare il modulo SuperTest.
+ <br>
+
+![immagine](https://user-images.githubusercontent.com/57845191/172157036-65423a54-8086-4bef-b2c9-03d7bd44dfeb.png)<br>
+_[Figura 2]: Testing coverage_
+
+<br>
+
+* **Human testing** [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1BHRkJkyUi2-QTQ3jSfJG-tSn1QqWQEyjNp-IFRrHZZY/edit?usp=sharing): al fine di testare il resto del codice implementato, ad esempio i moduli Javascript che interagiscono con il web service, sono state messe in pratica delle sessioni di human testing. Quest'ultimo ha contribuito significativamente a migliorare la produttività e la qualità del software prodotto. Le sessioni di human testing sono state organizzate in forma tabellare:
+    * Colonna number: indentificatore numerico del test
+    * Colonna description: aspetto che si intende testare
+    * Colonna test case data: riassunto delle operazioni svolte nel corso del test
+    * Colonna preconditions: eventuali precondizioni che devono essere rispettate prima dell'elaborazione di un test
+    * Colonna dependences: alcuni test case possono dipendere da altri test case. In questa colonna vengono espresse questo tipo di dipendenze
+   * Colonna expected result: l'operatore che svolge lo human test riassume in questa colonna il risultato che si aspetta dalle operazioni svolte
+   * Colonna actual result: l'operatore che svolge lo human test riporta in questa colonna l'output effettivo a seguito delle operazioni svolte
+   * Notes: in questa colonna vengono riportate eventuali osservazioni ad esempio nell'eventualità in cui esista una discrepanza tra l'expected result e l'actual result
+
 **Sprint review**: <br>
 **Product backlog refinement**:<br>
 **Sprint Retrospective**:<br>
