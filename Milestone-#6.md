@@ -10,7 +10,7 @@ In consonanza con la metafora dell'automobile introdotta nello sprint precedente
 
 <br>
 
-**Sprint planning**: [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1Z484mQmc8YoixbpCigHjDTbwYRzPBiXwg8N_6eWgcjY/edit#gid=0)<br>
+**Sprint planning**: [link Google spreadsheet Sprint Backlog](https://docs.google.com/spreadsheets/d/1Z484mQmc8YoixbpCigHjDTbwYRzPBiXwg8N_6eWgcjY/edit#gid=0)<br>
 
 * All'inizio dell'incontro è stata valutata la team capacity prima della deadline per il rilascio della nuova versione del software. La stima ha tenuto conto dei seguenti spetti: _focus factor_ che ha caratterizzato lo sprint precedente; _maggiori competenze_ del team sia per quanto riguarda le tecnologie utilizzate sia per quanto riguarda l'utilizzo della metodologia agile. Sulla base di questi ragionamenti è stato costruito lo sprint backlog che caraterrizzerà la seconda iterazione.
 
