@@ -14,7 +14,7 @@ In consonanza con la metafora dell'automobile introdotta nello sprint precedente
 
 * All'inizio dell'incontro è stata valutata la team capacity prima della deadline per il rilascio della nuova versione del software. La stima ha tenuto conto dei seguenti spetti: _focus factor_ che ha caratterizzato lo sprint precedente; _maggiori competenze_ del team sia per quanto riguarda le tecnologie utilizzate sia per quanto riguarda l'utilizzo della metodologia agile. Sulla base di questi ragionamenti è stato costruito lo sprint backlog che caraterrizzerà la seconda iterazione.
 
-* In analogia con quanto definito nello sprint goal viene introdotta nel product backlog la user story Affidabilità, per la quale l'utilizzatore del servizio Impiantando, vuole essere sicuro che con elevata probabilità non troverà malfunzionamenti nell'utilizzo del prodotto software. Nel corso del meeting sono stati conseguentementi stimati l'importanza, l'effort e l'how to demo di questa user story.
+* In analogia con quanto definito nello sprint goal viene introdotta nello sprint backlog la user story Affidabilità, per la quale l'utilizzatore del servizio Impiantando, vuole essere sicuro che con elevata probabilità non troverà malfunzionamenti nell'utilizzo del prodotto software. Nel corso del meeting sono stati conseguentementi stimati l'importanza, l'effort e l'how to demo di questa user story.
 
 * E' stata discussa la user story Assistenza cliente il cui effort era stato inizialmente valutato con un punto di domanda. Per questa iterazione si sceglie di soddisfare il bisogno in modo semplice. Viene aggiunto un footer alle pagine, con indicati gli estremi per contattare l'assistenza. Il feedback da parte degli utilizzatori permetterà di capire meglio se sarà necessario raffinare lo sviluppo di questo aspetto negli sprint successivi.
 
@@ -75,6 +75,14 @@ Al fine di soddisfare la user story _Assistenza cliente_ si ritiene sufficiente 
 * Next steps: allo stato attuale il servizio è completo di tutte funzionalità più importanti, sia dal punto di vista dei requisiti funzionali sia dei requisiti non funzionali. La prossima iterazione intende avvicinare progressivamente il prodotto alla sua versione più completa. Prima di tutto il software dovrà soddisfare le user story _Esportazione lista partecipanti_ e _Notifiche_, che non sono ancora state attualmente prese in considerazione. A quel punto grazie ai feedback raccolti nel corso della discussione della demo sarà possibile raffinare ulteriormente le funzionalità già rilasciate. Infine, scopo della prossima iterazione, sarà quello di concretizzare gli elementi innovativi introdotti con la metodologia del design thinking.
 
 **Product backlog refinement**:<br>
+Nel corso del meeting si è ragionato sulla necessità di introdurre nel product backlog delle user story al fine di concretizzare gli aspetti innovativi introdotti nel corso del processo di design thinking nel contesto della Milestone 4. Tuttavia si ritiene opportuno rimandare la formulazione dettagliata delle user story riguardanti questi aspetti all'inizio del prossimo sprint. Per il momento la riflessione del team ha avuto lo scopo di chiarire gli aspetti che saranno introdotti come segue:
+
+* Visualizzazione centri sportivi: la sezione dell'applicativo _Explore Impiantando_ dovrà essere aggiornata come schematizzato nei mockup proposti nella Milestone 4. Con questa soluzione si intende velocizzare la ricerca di un centro sportivo sulla base della propria posizione geografica. L'attuale interfaccia dal design convenzionale, non consente una visione così ampia e immediata delle realtà registrate alla piattaforma.
+
+* Lettura informazioni impianti sportivi: una delle funzionalità più importanti del progetto è quella di consentire la visualizzazione degli impianti presenti all’interno di un centro sportivo. Anche per questo aspetto dovranno essere implementate user story per ricostruire l'idea schematizzata nella Milestone 4. Una rappresentazione 2D innovativa, come quella proposta nella documentazione precedente, permette infatti di capire a colpo d’occhio quali attività possono essere svolte.
+
+* Lo sport come stile di vita: la metodologia del design thinking ha portato all'idezione della formula innovativa illustrata nella Milestone 4 volta a invertire il processo di iscrizione ai corsi attualmente proposto all'interno del programma. Il team ritiene questa idea particolarmente interessante. Per tanto le user story che riguardano questo aspetto dovranno essere caratterizzate da un'importanza maggiore rispetto ad altre.
+
 **Sprint Retrospective**:<br>
 
 # Sezione finale
