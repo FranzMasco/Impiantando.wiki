@@ -86,6 +86,7 @@ Nel corso del meeting si è ragionato sulla necessità di introdurre nel product
 **Sprint Retrospective**:<br>
 Al termine dello sprint si è svolto un meeting per riflettere su come è stata svolta l'iterazione al fine di identificare elementi utili per migliorare i prossimi sprint.
 * Cosa è andato bene
+
     i. Anche in questo sprint l'abitudine di svolgere il daily scrum meeting si è rivelata essere molto utile. I brevi incontri rendono migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è costantemente aggiornato sullo svolgimento dei vari aspetti del progetto.<br>
 
    ii. Anche in questo sprint la strategia di branching adottata è stata messa in pratica efficacemente
@@ -104,16 +105,16 @@ Al termine dello sprint si è svolto un meeting per riflettere su come è stata 
 
   ii. Progressivamente si è abbandonata la pratica di riportare su Slack il riassunto di ogni daily scrum meeting. Molto spesso infatti si tendeva a comporre verbali sbrigativi, ripetitivi e quindi di scarsa utilità. Per questo motivo con il tempo il team ha deciso di riassumere sulla piattaforma Slack solo i meeting più significativi come utili punti di riferimento.
 
- iii. Nel precedente sprint retrospective è stato appuntato il fatto che la collaborazione al progetto di persona porta a risultati migliori, probabilmente grazie a una miglior comunicazione tra i membri del team. Nonostante il fatto che inizialmente il team è riuscito ad incontrarsi più di frequente, purtroppo complice il progressivo finire delle lezioni, il lavoro nel corso della maggior parte dei giorni di sprint si è svolto collaborando in remoto. Fortunatamente la famigliarità progressivamente acquisita nell'utilizzo di piattaforme di VoIP, messagistica istantanea e distribuzione digitale a questi scopi, ha comportato risultati positivi.
+    iii. Nel precedente sprint retrospective è stato appuntato il fatto che la collaborazione al progetto di persona porta a risultati migliori, probabilmente grazie a una miglior comunicazione tra i membri del team. Nonostante il fatto che inizialmente il team è riuscito ad incontrarsi più di frequente, purtroppo complice il progressivo finire delle lezioni, il lavoro nel corso della maggior parte dei giorni di sprint si è svolto collaborando in remoto. Fortunatamente la famigliarità progressivamente acquisita nell'utilizzo di piattaforme di VoIP, messagistica istantanea e distribuzione digitale a questi scopi, ha comportato risultati positivi.
 
 
 * Cosa possiamo fare per migliorare
 
-  i. Durante l'incontro il team riflette che è opportuno imporsi dei constraint più stringenti sulla durata dei daily scrum meeting.
+    i. Durante l'incontro il team riflette che è opportuno imporsi dei constraint più stringenti sulla durata dei daily scrum meeting.
   
- ii. Il team si impone di dedicare periodicamente uno spazio alla studio e alla consultazione di materiale di approfondimento anche se talvolta può non sembrare necessario ad esempio per il fatto di possedere una maggiore esperienza.
+    ii. Il team si impone di dedicare periodicamente uno spazio alla studio e alla consultazione di materiale di approfondimento anche se talvolta può non sembrare necessario ad esempio per il fatto di possedere una maggiore esperienza.
 
- iii. Il team è attualmente composto da soli tre elementi. Tuttavia si considera interessante sperimentare nel prossimo sprint la tecnica agile di sviluppo del software del ([pair programming](https://it.wikipedia.org/wiki/Pair_programming)).
+    iii. Il team è attualmente composto da soli tre elementi. Tuttavia si considera interessante sperimentare nel prossimo sprint la tecnica agile di sviluppo del software del ([pair programming](https://it.wikipedia.org/wiki/Pair_programming)).
 
 # Sezione finale
 **Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato**: <br>
