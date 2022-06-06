@@ -48,7 +48,7 @@ _[Figura 2]: Testing coverage_
 
 <br>
 
-* **Human testing** [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1BHRkJkyUi2-QTQ3jSfJG-tSn1QqWQEyjNp-IFRrHZZY/edit?usp=sharing): al fine di testare il resto del codice implementato, ad esempio i moduli Javascript che interagiscono con il web service, sono state messe in pratica delle sessioni di human testing. Quest'ultimo ha contribuito significativamente a migliorare la produttività e la qualità del software prodotto. Le sessioni di human testing sono state organizzate in forma tabellare:
+* **Human testing** [link Google spreadsheet](https://docs.google.com/spreadsheets/d/1JBj0kcKAB0w933d6GhzfxSSfZJ6tvjBffGkxjVgSJXY/edit?usp=sharing): al fine di testare il resto del codice implementato, ad esempio i moduli Javascript che interagiscono con il web service, sono state messe in pratica delle sessioni di human testing. Quest'ultimo ha contribuito significativamente a migliorare la produttività e la qualità del software prodotto. In questa fase il codice è stato osservato dal punto di vista della semantica piuttosto che dal punto di vista asettico delle singole funzionalità. Le sessioni di human testing sono state organizzate in forma tabellare:
     * Colonna number: indentificatore numerico del test
     * Colonna description: aspetto che si intende testare
     * Colonna test case data: riassunto delle operazioni svolte nel corso del test
@@ -59,6 +59,21 @@ _[Figura 2]: Testing coverage_
    * Notes: in questa colonna vengono riportate eventuali osservazioni ad esempio nell'eventualità in cui esista una discrepanza tra l'expected result e l'actual result
 
 **Sprint review**: <br>
+Al termine dell'iterazione è stata svolta una demo. Quest'ultima ha permesso di elaborare dei feedback e delle riflessioni nel corso del meeting. Di seguito di riassumono gli aspetti più importanti che sono emersi:<br>
+
+* Deployment del prodotto su un servizio di hoising remoto: è stata accolta positivamente la possibilità di provare il prodotto dai propri dispositivi senza necessitare dell'installazione di una versione locale<br>
+
+* Sprint goal review: nel corso dell'implementazione sono state implementate le funzionalità volte a soddisfare i bisogni dell'utilizzatore finale in termini di _completezza_ e _usabilità_, come espresso nella definizione dello sprint goal.<br>
+      In sintesi:
+    * E' stata completata la user story _Modifica corso_ non del tutto finita nello sprint precedente
+    * Per quanto riguarda l'_usabilità_ sono stati inseriti messaggi di feedback e di errore che guidano l'utilizzatore nel corso dell'esperienza. Inoltre ogni interfaccia utente è stata significativamente raffinata con il framework Bootsrap
+    * Sono state implementate le funzionalità al fine di soddisfare quei bisogni dell'utilizzatore finale non contemplati nel prodotto della prima iterazione. In questo stato il prodotto è completo in tutte le sue funzioni più importanti
+
+* Feedback: la demo ha dimostrato che tutte le funzionalità implementate soddisfano i bisogni discussi nel corso della preparazione delle user story. Durante il meeting è stato in particolare apprezzato il miglioramento per quanto riguarda l'usabilità del prodotto software. Grazie ai messaggi di feedback, ai messaggi di errore e a un front-end più accattivante, l'esperienza dell'utilizzatore finale ha avuto un riscontro più positivo rispetto all'iterazione precedente.
+Al fine di soddisfare la user story _Assistenza cliente_ si ritiene sufficiente la soluzione proposta, che prevede la presenza di un footer con i contatti dell'assistenza sempre visibile all'utilizzatore su tutte le pagine.
+
+* Next steps: allo stato attuale il servizio è completo di tutte funzionalità più importanti, sia dal punto di vista dei requisiti funzionali sia dei requisiti non funzionali. La prossima iterazione intende avvicinare progressivamente il prodotto alla sua versione più completa. Prima di tutto il software dovrà soddisfare le user story _Esportazione lista partecipanti_ e _Notifiche_, che non sono ancora state attualmente prese in considerazione. A quel punto grazie ai feedback raccolti nel corso della discussione della demo sarà possibile raffinare ulteriormente le funzionalità già rilasciate. Infine, scopo della prossima iterazione, sarà quello di concretizzare gli elementi innovativi introdotti con la metodologia del design thinking.
+
 **Product backlog refinement**:<br>
 **Sprint Retrospective**:<br>
 
