@@ -84,6 +84,36 @@ Nel corso del meeting si è ragionato sulla necessità di introdurre nel product
 * Lo sport come stile di vita: la metodologia del design thinking ha portato all'idezione della formula innovativa illustrata nella Milestone 4 volta a invertire il processo di iscrizione ai corsi attualmente proposto all'interno del programma. Il team ritiene questa idea particolarmente interessante. Per tanto le user story che riguardano questo aspetto dovranno essere caratterizzate da un'importanza maggiore rispetto ad altre.
 
 **Sprint Retrospective**:<br>
+Al termine dello sprint si è svolto un meeting per riflettere su come è stata svolta l'iterazione al fine di identificare elementi utili per migliorare i prossimi sprint.
+* Cosa è andato bene
+    i. Anche in questo sprint l'abitudine di svolgere il daily scrum meeting si è rivelata essere molto utile. I brevi incontri rendono migliore la collaborazione all'interno del gruppo di lavoro. Con queste occasioni infatti ogni membro del gruppo è costantemente aggiornato sullo svolgimento dei vari aspetti del progetto.<br>
+
+   ii. Anche in questo sprint la strategia di branching adottata è stata messa in pratica efficacemente
+
+  iii. Ancora una volta la piattaforma Discord ha permesso al team di collaborare e rimanere in contatto anche quando non è stato possibile incontrarsi di persona
+
+  iv. I tool a supporto della metodologia agile tra cui i fogli di lavoro condivisi, la whiteboard di github hanno confermato la loro efficacia
+
+   v. Le maggiori competenze dei membri del team sia dal punto di vista delle tecnologie adottate sia dal punto di vista dell'utilizzo della metodologia agile hanno permesso di quantificare in modo più accurato le stime degli effort. Questo ha permesso di completare tutti i task dello sprint backlog.
+
+  vi. Il team pensa di aver migliorato nel corso di questa iterazione la propria capacità di suddivisione del lavoro. Quest'ultimo aspetto è stato anche conseguenza di una maggiore familiarità con l'utilizzo della metodologia agile. Tali fattori hanno determinato minori livelli di stress, l'opportunità di imparare cose nuove, produrre soluzioni dal nostro punto di vista più avanzate e di maggiore qualità.
+
+* Cosa non è andato bene
+
+   i. Spesso è stato trascurato il task tipico di ogni user story _Eventuale produzione di documentazione utile_.
+
+  ii. Progressivamente si è abbandonata la pratica di riportare su Slack il riassunto di ogni daily scrum meeting. Molto spesso infatti si tendeva a comporre verbali sbrigativi, ripetitivi e quindi di scarsa utilità. Per questo motivo con il tempo il team ha deciso di riassumere sulla piattaforma Slack solo i meeting più significativi come utili punti di riferimento.
+
+ iii. Nel precedente sprint retrospective è stato appuntato il fatto che la collaborazione al progetto di persona porta a risultati migliori, probabilmente grazie a una miglior comunicazione tra i membri del team. Nonostante il fatto che inizialmente il team è riuscito ad incontrarsi più di frequente, purtroppo complice il progressivo finire delle lezioni, il lavoro nel corso della maggior parte dei giorni di sprint si è svolto collaborando in remoto. Fortunatamente la famigliarità progressivamente acquisita nell'utilizzo di piattaforme di VoIP, messagistica istantanea e distribuzione digitale a questi scopi, ha comportato risultati positivi.
+
+
+* Cosa possiamo fare per migliorare
+
+  i. Durante l'incontro il team riflette che è opportuno imporsi dei constraint più stringenti sulla durata dei daily scrum meeting.
+  
+ ii. Il team si impone di dedicare periodicamente uno spazio alla studio e alla consultazione di materiale di approfondimento anche se talvolta può non sembrare necessario ad esempio per il fatto di possedere una maggiore esperienza.
+
+ iii. Il team è attualmente composto da soli tre elementi. Tuttavia si considera interessante sperimentare nel prossimo sprint la tecnica agile di sviluppo del software del ([pair programming](https://it.wikipedia.org/wiki/Pair_programming)).
 
 # Sezione finale
 **Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato**: <br>
