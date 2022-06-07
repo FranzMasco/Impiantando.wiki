@@ -138,6 +138,18 @@ Il server side della nostra architettura REST-compliant si compone di:
 Per inserire, cancellare, modificare, visualizzare le risorse del nostro sistema informativo, i metodi del web service interagiscono con le API esposte da Mongo DB.
 
 **CI/CD**: <br>
+Il progetto utilizza GitHub Actions per gestire l'insieme di passaggi automatizzati che vengono eseguiti per fornire una nuova versione del software. La pipeline di integrazione e distribuzione continua (CI/CD) si compone dei seguiti passaggi:
+* Build: la fase di compilazione dell'applicazione
+* Test: la fase in cui il codice viene testato
+* Rilascio: la fase in cui l'applicazione viene fornita al repository
+* Deployment: in questa fase il codice viene distribuito sulla piattaforma Cloud Heroku
+<br>
+Il principale vantaggio di una soluzione di questo tipo sta nell'automazione delle procedure coinvolte, benché ognuna di esse possa essere eseguita manualmente.<br>
+<br>
+
+![immagine](https://user-images.githubusercontent.com/57845191/172342800-b7ab2673-3930-41b5-8597-d273db45079a.png)<br>
+_[Figura 5]: Continuous integration e continuous deployment_
+
 **Stack tecnologico utilizzato**: <br>
 **Conclusioni finali**:<br>
 
