@@ -123,6 +123,7 @@ _[Figura 3]: Diagramma infrastrutturale del deploy finale_
 <br>
 
 L'architettura di riferimento è il modello Client/Server.
+
 <br>
 
 * **Client**<br>
@@ -133,6 +134,7 @@ Parte della logica computazionale risiede dunque lato client. In particolare una
 Il server side della nostra architettura REST-compliant si compone di:
 
 1. Un web server ospitato sulla piattaforma di hoisting Heroku. Qui ci sono i file delle pagine web che compongono la user interface di Impiantando. Inoltre, qui è anche presente il codice delle operazioni HTTP (GET, POST, PATCH, DELETE) che caratterizzano il servizio web. Questi metodi incapsulano la complessità interna della loro implementazione. In questo senso l'utilizzatore delle API intergisce con il web service, come spiegato nella documentazione, richiamando i metodi esposti.
+Ogni interazione con il server avviene in modalità stateless.
 
 2. Un persistent layer ospitato in cloud dalla piattafroma MongoDB Atlas Database ([https://cloud.mongodb.com](https://cloud.mongodb.com)). Qui sono memorizzate le nostre web resource rappresentate testualmente in formato JSON. In figura 4 viene proposto lo schema della base di dati.
 Per inserire, cancellare, modificare, visualizzare le risorse del nostro sistema informativo, i metodi del web service interagiscono con le API esposte da Mongo DB.
@@ -164,6 +166,40 @@ Il principale vantaggio di una soluzione di questo tipo sta nell'automazione del
 _[Figura 5]: Continuous integration e continuous deployment_
 
 **Stack tecnologico utilizzato**: <br>
+
+In questa sezione vengono descritte le tecnologie, i moduli, le librerie utilizzate per l'implementazione del prodotto software.
+
+* HTML <br>
+La struttura delle pagine delle quali la web application si compone, è descritta con il linguaggio di markup HTML.
+
+* CSS <br>
+La formattazione di alcuni elementi presenti nei documenti HTML è definita in CSS.
+
+* JavaScript <br>
+Il linguaggio di programmazione per l'elaborazione lato client è JavaScript. Principalmente le funzioni Javascript interagiscono in modo asincrono con i servizi offerti dall'API. Tali operazioni vengono delegate al modulo Javascript `fetch()`. Quest'ultimo scambia informazioni con il web service manipolando parte della pipeline HTTP, in particolare il contenuto del HTTP request e del HTTP response. Le informazioni così ottenute possono essere inettate dinamicamente all'interno delle pagine della web application. 
+
+* Bootstrap <br>
+Il framework Bootstrap è utilizzato per personalizzare gli elementi del front-end conferendo loro una stile più moderno, più intuitivo, più accattivante.
+
+* Node.js <br>
+Il codice lato back-end è implementato in Node.js. Tra i vantaggi di questa scelta abbiamo: una più semplice sincronizzazione poiché sia il lato server che il lato client sono scritti nello stesso linguaggio di programmazione; la possibilità di sfruttare i vantaggi del package manager NPM; buone prestazioni grazie al motore V8 di Google.
+
+* Express <br>
+Obiettivo principale del progetto è quello di implementare un servizio REST API. Lo sviluppo della uniform interface si concretizza in un insieme di metodi HTTP (GET, POST, PATCH, DELETE). Quest'ultimi sono stati realizzati utilizzando il framework per applicazioni web Express.
+
+* MongoDB
+Le risorse che compongono il REST API service sono memorizzate in modo persistente in un database NoSQL gestito dal DBMS MongoDB. In quest'ultimo le risorse sono rappresentate in documenti in stile JSON con schema dinamico. Il codice Node.js interagisce con la base di dati importando il modulo _mongoose_. 
+
+* JSON Web Token
+In consonanza con il paradigma stateless, il controllo degli accessi alla nostra applicazione utilizza un meccanismo token-based. A questo scopo si importa il modulo _jsonwebtoken_ utilizzato per creare e verificare JSON web tokens.
+In sintesi il processo di autenticazione e autorizzazione si sviluppa come segue:
+    * Per autenticarsi si interroga l'API specificando nel body della richiesta un nome utente e una password. Se le credenziali sono corrette il web service include nell'header di risposta un JSON web token. Quest'ultimo viene costruito con il modulo _jsonwebtoken_ a partire dal payload della richiesta HTTP e una chiave di cifratura segreta. Il jwt viene quindi memorizzato nei cookie del browser con altre informazioni identificative dell'utente autenticato.
+    * La fase di autorizzazione avviene inserendo nella richiesta HTTP il JSON web token. L'esecuzione di alcune API viene filtrata da middleware Express volti a controllare la validità del jwt specificato.
+
+* Jest - supertest
+Il testing automatizzato è sviluppato con il modulo _supertest_. Il codice così costruito verifica che il comportamento dei metodi esposti dal web service sia quello atteso e dichiarato all'interno della documentazione.
+
+
 **Conclusioni finali**:<br>
 
 
