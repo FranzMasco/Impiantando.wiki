@@ -125,11 +125,11 @@ _[Figura 3]: Diagramma infrastrutturale del deploy finale_
 L'architettura di riferimento è il modello Client/Server.
 <br>
 
-* **Client**
+* **Client**<br>
 Il browser è l'applicativo client che permette di eseguire la web application. Attraverso il protocollo HTTP il client interroga il server remoto che invia le pagine web in modo che possano essere elaborate e visualizzate dal browser. Le pagine web vengono popolate da codice Javascript. I metodi Javascript eseguiti lato client interrogano in modo asincrono le API esposte dal servizio REST il quale risponde con file in formato JSON per rappresentare le risorse richieste. A quel punto l'elaborazione Javascript consente di aggiornare dinamicamente il contenuto del DOM.
 Parte della logica computazionale risiede dunque lato client. In particolare una volta completato il processo di autenticazione, le informazioni di interesse che identificano l'utente autenticato vengono memorizzate all'interno dei cookie del browser e gestite esclusivamente dal client. In questo modo si rispetta il paradigma stateless tipico del servizio RESTful da noi implementato. 
 
-* **Server**
+* **Server**<br>
 Il server side della nostra architettura REST-compliant si compone di:
 
 1. Un web server ospitato sulla piattaforma di hoisting Heroku. Qui ci sono i file delle pagine web che compongono la user interface di Impiantando. Inoltre, qui è anche presente il codice delle operazioni HTTP (GET, POST, PATCH, DELETE) che caratterizzano il servizio web. Questi metodi incapsulano la complessità interna della loro implementazione. In questo senso l'utilizzatore delle API intergisce con il web service, come spiegato nella documentazione, richiamando i metodi esposti.
