@@ -201,6 +201,18 @@ Il testing automatizzato è sviluppato con il modulo _supertest_. Il codice cos�
 
 
 **Conclusioni finali**:<br>
+Al termine di questa esperienza il team è soddisfatto dei propri risulati. Alla fine del secondo sprint tutti gli elementi che ci eravamo preventivati sono stati completati. In alcuni aspetti i risultati ottenuti hanno superato le aspettative iniziali.<br>
+All'inizio del progetto il team non possedeva esperienza pregressa su molte delle tecnologie utilizzate. In questo senso il progetto è stata un'opportunità per apprendere e mettere in pratica tante cose nuove. In generale il progetto è evoluto seguendo un processo iterativo riassumibile in tre passaggi:
+1. Imparare in tempi brevi come utilizzare una determinata tecnologia
+2. Condividere con gli altri membri del gruppo quello che si è imparato
+3. Mettere in pratica quello che si è appreso per creare qualcosa di nuovo o migliorare aspetti già presenti
 
+<br>
+
+Alcuni membri del team erano già stati coinvolti in passato all'interno di progetti software sviluppati seguendo metodologie agili. Questo progetto tuttavia ha permesso di acquisire una maggiore famigliarità con queste pratiche portando alla luce aspetti e potenzialità che non si conoscenvano.
+
+<br>
+
+Similmente, tutti nel gruppo di lavoro avevano già utilizzato git. Tuttavia nessuno aveva mai messo in pratica una precisa strategia di branching. In questo contesto il team si è sorpreso dell'efficacia del workflow utilizzato sia per gestire il versionamento del software sia per supportare la collaborazione nel suo sviluppo. 
 
 
