@@ -137,6 +137,19 @@ Il server side della nostra architettura REST-compliant si compone di:
 2. Un persistent layer ospitato in cloud dalla piattafroma MongoDB Atlas Database ([https://cloud.mongodb.com](https://cloud.mongodb.com)). Qui sono memorizzate le nostre web resource rappresentate testualmente in formato JSON. In figura 4 viene proposto lo schema della base di dati.
 Per inserire, cancellare, modificare, visualizzare le risorse del nostro sistema informativo, i metodi del web service interagiscono con le API esposte da Mongo DB.
 
+<br>
+
+![immagine](https://user-images.githubusercontent.com/57845191/172346660-bc5e1f2d-daa9-4783-bb11-f77790fcdbfa.png)<br>
+_[Figura 4.1]_
+
+<br>
+
+![immagine](https://user-images.githubusercontent.com/57845191/172346758-34cd2888-8626-4d41-a8aa-9bf58243439a.png)<br>
+_[Figura 4.2]_
+
+<br>
+
+
 **CI/CD**: <br>
 Il progetto utilizza GitHub Actions per gestire l'insieme di passaggi automatizzati che vengono eseguiti per fornire una nuova versione del software. La pipeline di integrazione e distribuzione continua (CI/CD) si compone dei seguiti passaggi:
 * Build: la fase di compilazione dell'applicazione
