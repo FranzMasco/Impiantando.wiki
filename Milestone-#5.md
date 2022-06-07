@@ -26,7 +26,7 @@ L'implementazione della applicazione web è contenuto nella cartella **WebApplic
 
 - `.github/workflows/node.js.yml` : in questo file viene descritto il workflow per la continuous integration e il continuous deployment del prodotto software<br>
 
-All'interno della cartella `Web Application` si aggiungono le due seguenti sottocartelle:
+All'interno della cartella **Web Application** si aggiungono le due seguenti sottocartelle:
 
 - `routes_v2` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application. In particolare i file presenti in questa cartella implementano i metodi che caraterrizzano la versione numero due del web service
 - `test` : cartella contenente i file per il testing automatizzato
