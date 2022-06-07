@@ -20,7 +20,18 @@ L'implementazione della applicazione web è contenuto nella cartella **WebApplic
 - `.env.example` : L'applicazione utilizza delle variabili d'ambiente specificate all'interno di un file `.env`. In `.env.example` viene esemplificata la struttura del file `.env`. Per eseguire l'applicazione in locale è necessario creare il file `.env` e compilarlo come spiegato in `.env.example`
 - `models` : cartella contenente i modelli che sono stati mappati all'interno della base di dati
 - `public` : cartella contenente i file utilizzati dal browser dell'utente che usufruisce del servizio esposto dalle API di Impiantando
-- `routes` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application<br>
+- `routes` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application
+
+===AGGIORNAMENTO ORGANIZZAZIONE REPOSITORY NEL CORSO DELLA MILESTONE 6===
+
+- `.github/workflows/node.js.yml` : in questo file viene descritto il workflow per la continuous integration e il continuous deployment del prodotto software<br>
+
+All'interno della cartella `Web Application` si aggiungono le due seguenti sottocartelle:
+
+- `routes_v2` : cartella contenente un file specifico per raggruppare le routes e i middleware appartenenti a uno stesso aspetto della web application. In particolare i file presenti in questa cartella implementano i metodi che caraterrizzano la versione numero due del web service
+- `test` : cartella contenente i file per il testing automatizzato
+
+<br>
 
 **Strategia di branching**: `Gitflow Workflow`<br>
 Per agevolare la collaborazione nello sviluppo del prodotto software è stata adottata la strategia di branching _Gitflow Workflow_. Il workflow utilizza due branch principali: **main** (corrispondente a _Master_ in figura) e **develop**. Il branch master ospita la storia delle release ufficiali del prodotto software. Il branch develop invece è quello che si percorre nel corso del processo implementativo e dal quale si diramano i branch corrispondenti alle diverse funzionalità. I commit sul branch main sono stati etichettati con dei tag per tenere traccia della versione del software pubblicato.<br>
