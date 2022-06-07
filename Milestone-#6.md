@@ -118,7 +118,7 @@ Al termine dello sprint si è svolto un meeting per riflettere su come è stata 
 
 # Sezione finale
 **Diagramma infrastrutturale del deploy finale**: <br>
-![immagine](https://user-images.githubusercontent.com/57845191/172312409-41f5c9ed-6d9a-4b6e-a17a-0986929c3464.png)<br>
+![immagine](https://user-images.githubusercontent.com/57845191/172330458-b5649c00-d358-4a26-a990-59b29d30471e.png)<br>
 _[Figura 3]: Diagramma infrastrutturale del deploy finale_
 <br>
 
