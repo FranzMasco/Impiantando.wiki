@@ -153,7 +153,7 @@ _[Figura 4.2]_
 
 
 **CI/CD**: <br>
-Il progetto utilizza GitHub Actions per gestire l'insieme di passaggi automatizzati che vengono eseguiti per fornire una nuova versione del software. La pipeline di integrazione e distribuzione continua (CI/CD) si compone dei seguiti passaggi:
+Il progetto utilizza GitHub Actions per gestire l'insieme di passaggi automatizzati che vengono eseguiti per fornire una nuova versione del software. La pipeline di integrazione e distribuzione continua (CI/CD) si compone dei seguenti passaggi:
 * Build: la fase di compilazione dell'applicazione
 * Test: la fase in cui il codice viene testato
 * Rilascio: la fase in cui l'applicazione viene fornita al repository
