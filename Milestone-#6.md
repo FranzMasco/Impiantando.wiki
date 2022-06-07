@@ -117,7 +117,28 @@ Al termine dello sprint si è svolto un meeting per riflettere su come è stata 
     iii. Il team è attualmente composto da soli tre elementi. Tuttavia si considera interessante sperimentare nel prossimo sprint la tecnica agile di sviluppo del software del ([pair programming](https://it.wikipedia.org/wiki/Pair_programming)).
 
 # Sezione finale
-**Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato**: <br>
+**Diagramma infrastrutturale del deploy finale**: <br>
+![immagine](https://user-images.githubusercontent.com/57845191/172312409-41f5c9ed-6d9a-4b6e-a17a-0986929c3464.png)<br>
+_[Figura 3]: Diagramma infrastrutturale del deploy finale_
+<br>
+
+L'architettura di riferimento è il modello Client/Server.
+<br>
+
+* **Client**
+Il browser è l'applicativo client che permette di eseguire la web application. Attraverso il protocollo HTTP il client interroga il server remoto che invia le pagine web in modo che possano essere elaborate e visualizzate dal browser. Le pagine web vengono popolate da codice Javascript. I metodi Javascript eseguiti lato client interrogano in modo asincrono le API esposte dal servizio REST il quale risponde con file in formato JSON per rappresentare le risorse richieste. A quel punto l'elaborazione Javascript consente di aggiornare dinamicamente il contenuto del DOM.
+Parte della logica computazionale risiede dunque lato client. In particolare una volta completato il processo di autenticazione, le informazioni di interesse che identificano l'utente autenticato vengono memorizzate all'interno dei cookie del browser e gestite esclusivamente dal client. In questo modo si rispetta il paradigma stateless tipico del servizio RESTful da noi implementato. 
+
+* **Server**
+Il server side della nostra architettura REST-compliant si compone di:
+
+1. Un web server ospitato sulla piattaforma di hoisting Heroku. Qui ci sono i file delle pagine web che compongono la user interface di Impiantando. Inoltre, qui è anche presente il codice delle operazioni HTTP (GET, POST, PATCH, DELETE) che caratterizzano il servizio web. Questi metodi incapsulano la complessità interna della loro implementazione. In questo senso l'utilizzatore delle API intergisce con il web service, come spiegato nella documentazione, richiamando i metodi esposti.
+
+2. Un persistent layer ospitato in cloud dalla piattafroma MongoDB Atlas Database ([https://cloud.mongodb.com](https://cloud.mongodb.com)). Qui sono memorizzate le nostre web resource rappresentate testualmente in formato JSON. In figura 4 viene proposto lo schema della base di dati.
+Per inserire, cancellare, modificare, visualizzare le risorse del nostro sistema informativo, i metodi del web service interagiscono con le API esposte da Mongo DB.
+
+**CI/CD**: <br>
+**Stack tecnologico utilizzato**: <br>
 **Conclusioni finali**:<br>
 
 
